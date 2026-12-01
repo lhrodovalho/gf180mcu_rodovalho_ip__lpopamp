@@ -1,0 +1,192 @@
+# SPDX-FileCopyrightText: 2026 Tim Edwards and Simon Dorrer
+# SPDX-License-Identifier: Apache-2.0 WITH SHL-2.1
+#
+#--------------------------------------------------------------
+# CACE circuit characterization file
+#--------------------------------------------------------------
+
+name:           lpopamp
+description:    Low power operational amplifier macro for GF180mcu
+PDK:            gf180mcuD
+
+cace_format:    5.2
+
+authorship:
+  designer:         Luis Henrique Rodovalho
+  company:          NaN
+  creation_date:    December 1, 2026
+  license:          Apache-2.0 WITH SHL-2.1
+
+paths:
+  root:             ..
+  schematic:        ../schematic/xschem
+  netlist:          cace/netlist
+  documentation:    cace/_docs
+  runs:             cace/_runs
+
+pins:
+  inm:
+    description: Inverting input
+    type: signal
+    direction: input
+  inp:
+    description: Non-inverting input
+    type: signal
+    direction: input
+  out:
+    description: Output
+    type: signal
+    direction: inout
+  avdd:
+    description: Analog voltage supply
+    type: power
+    direction: inout
+    Vmin: 3.0
+    Vmax: 5.5
+  avss:
+    description: Analog ground
+    type: ground
+    direction: inout
+  vsub:
+    description: Substrate input
+    type: ground
+    direction: inout
+  en:
+    description: Enable
+    type: signal
+    direction: input
+  ib:
+    description: Bising current
+    type: signal
+    direction: inout
+
+default_conditions:
+  vdd:
+    description: Analog power supply voltage
+    display: VDD
+    unit: V
+    typical: 5.0
+  ib:
+    description: Biasing current
+    display: IB
+    unit: A
+    typical: 4u
+  cl:
+    description: Capacitive load
+    display: CL
+    unit: F
+    typical: 50p
+  rl:
+    description: Capacitive load
+    display: RL
+    unit: Ohm
+    typical: 5k
+  corner_mos:
+    description: Process corner MOSFET
+    display: Corner MOSFET
+    typical: typical
+  corner_cap:
+    description: Process corner CAP
+    display: Corner CAP
+    typical: typical
+  temp:
+    description: Ambient temperature
+    display: Temperature
+    unit: °C
+    typical: 27
+
+parameters:
+  open_ac_params:
+    spec:
+      vos:
+        display: vos
+        description: Input refered offset voltage
+        unit: mV
+        minimum:
+          value: -5
+        typical:
+          value: 0
+        maximum:
+          value: 5
+      idd:
+        display: idd
+        description: Supply current consumption
+        unit: uA
+        minimum:
+          value: 100
+        typical:
+          value: 150
+        maximum:
+          value: 200
+      av0p1hz:
+        display: av
+        description: Open loop voltage gain
+        unit: dB
+        minimum:
+          value: 80
+        typical:
+          value: 90
+        maximum:
+          value: any
+      cmrr0p1hz:
+        display: cmrr
+        description: Common-mode rejection ratio
+        unit: dB
+        minimum:
+          value: 60
+        typical:
+          value: any
+        maximum:
+          value: any
+      psrr0p1hz:
+        display: cmrr
+        description: Power supply rejection ratio
+        unit: dB
+        minimum:
+          value: 60
+        typical:
+          value: any
+        maximum:
+          value: any
+      gbw:
+        display: gbw
+        description: Gain-bandwidth frequency
+        unit: megHz
+        minimum:
+          value: 1
+        typical:
+          value: any
+        maximum:
+          value: any
+      pm:
+        display: pm
+        description: Phase margin
+        unit: degree
+        minimum:
+          value: 55
+        typical:
+          value: any
+        maximum:
+          value: any
+
+    tool:
+      ngspice:
+        template: tb_lpopamp_open_ac.sch
+        format: ascii
+        suffix: .data
+        variables: [vos, idd, av0p1hz, cmrr0p1hz, psrr0p1hz, gbw, pm]
+    conditions:
+      vdd:
+        typical: 5.0
+        enumerate: [3.0, 5.5]
+      corner_mos:
+        typical: typical
+        enumerate: [ss, sf, fs, ff]
+      corner_cap:
+        typical: typical
+        enumerate: [ss, ff]
+      temp:
+        minimum: -40
+        typical: 27
+        maximum: 125
+
