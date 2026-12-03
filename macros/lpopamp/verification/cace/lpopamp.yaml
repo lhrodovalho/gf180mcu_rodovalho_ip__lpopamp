@@ -71,7 +71,7 @@ default_conditions:
     description: Biasing current
     display: IB
     unit: A
-    typical: 4u
+    typical: 4.25u
   cl:
     description: Capacitive load
     display: CL

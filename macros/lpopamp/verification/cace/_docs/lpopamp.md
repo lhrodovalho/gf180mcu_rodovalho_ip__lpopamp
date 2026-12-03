@@ -59,7 +59,7 @@
   + Description: Biasing current
   + Display: IB
   + Unit: A
-  + Typical: 4u
+  + Typical: 4.25u
 - cl
   + Description: Capacitive load
   + Display: CL
@@ -91,3 +91,8 @@
 ## Schematic
 
 ![Schematic of lpopamp](lpopamp_schematic.svg)
+
+## Layout
+
+![Layout of lpopamp with white background](lpopamp_w.png)
+![Layout of lpopamp with black background](lpopamp_b.png)

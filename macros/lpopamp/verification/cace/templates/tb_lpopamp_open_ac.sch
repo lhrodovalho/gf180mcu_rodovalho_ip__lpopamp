@@ -104,8 +104,9 @@ value="
 "
 }
 C {devices/code_shown.sym} 1100 -1120 0 0 {name=control only_toplevel=false value="
+.save v(ip) v(out) i(v_avdd)
 .option gmin=1e-15
-.option cshunt=1e-15
+*.option cshunt=1e-15
 .option rshunt=1e12
 .control
   * differential input
