@@ -25,8 +25,8 @@ X20 a_1680_2040# yb vddhi vddhi pfet_06v0 ad=0.54p pd=2.4u as=1.08p ps=4.8u w=1.
 X21 y xb a_2160_2040# vddhi pfet_06v0 ad=1.08p pd=4.8u as=0.54p ps=2.4u w=1.8u l=0.6u
 X22 a_1920_2040# yb a_1680_2040# vddhi pfet_06v0 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.6u
 X23 yb x vss vss nfet_06v0 ad=0.54p pd=2.4u as=0.54p ps=2.4u w=1.8u l=0.6u
-C0 y vddhi 1.26349f
-C1 yb vddhi 1.22629f
+C0 yb vddhi 1.22629f
+C1 y vddhi 1.26349f
 C2 qb vss 2.1771f
 C3 q vss 3.26484f
 C4 vddhi vss 9.82241f
@@ -1076,133 +1076,133 @@ X1036 a_32520_9840# zpp a_32280_9840# avdd pfet_06v0 ad=1.98p pd=7.2u as=1.98p p
 X1037 a_47880_9840# zpp a_47640_9840# avdd pfet_06v0 ad=1.98p pd=7.2u as=1.98p ps=7.2u w=6.6u l=0.6u
 X1038 bna en a_3240_1080# avss nfet_06v0 ad=1.98p pd=7.2u as=1.98p ps=7.2u w=6.6u l=0.6u
 X1039 a_35160_1080# znp a_34920_1080# avss nfet_06v0 ad=1.98p pd=7.2u as=1.98p ps=7.2u w=6.6u l=0.6u
-C0 inp xp0 1.56737f
-C1 inm ynp 5.36401f
-C2 bpb bpa_ 42.3645f
-C3 avdd bpa_ 24.3007f
-C4 avss zpp 4.63854f
-C5 avss xn 5.53409f
-C6 bnb enb 1.95993f
-C7 zpm o 42.5273f
-C8 bpa zpp 1.67045f
-C9 bpb a_15600_8110# 1.19718f
-C10 avdd a_15600_8110# 14.2517f
-C11 ypm zpm 9.05863f
-C12 ypm ypp 1.15122f
-C13 enb znp 7.40656f
-C14 inp ynm 6.43281f
-C15 en bpa_ 1.33939f
-C16 inm xn 3.66741f
-C17 znm bnb 7.94137f
-C18 ynp xp1 2.75095f
-C19 avss a_43320_1080# 4.93627f
-C20 znm znp 5.94734f
-C21 znm ynm 2.72714f
-C22 o ynp 1.37596f
-C23 enb bpa_ 1.44426f
-C24 bnb bna_ 15.3766f
-C25 zpm zpp 4.85362f
-C26 avss bpb 2.44549f
-C27 avdd avss 0.98193p
-C28 zpp ypp 22.214f
-C29 xn ypp 1.10649f
-C30 xp0 ynm 2.75095f
-C31 bpa bpb 9.52617f
-C32 avdd bpa 61.4305f
-C33 bnb znp 9.80187f
-C34 avss en 9.24374f
-C35 avdd inm 14.8498f
-C36 ypm zpp 12.546f
-C37 ynm znp 8.52938f
-C38 ypm xn 1.10649f
-C39 a_35640_8160# znp 1.6227f
-C40 en bpa 2.21044f
-C41 xn bna 1.76544f
-C42 zpm bpb 7.74006f
-C43 avss enb 42.6993f
-C44 avss inp 13.0274f
-C45 avdd zpm 28.9049f
-C46 avdd ypp 25.3815f
-C47 enb bpa 1.4995f
-C48 avdd xp1 4.46656f
-C49 en zpm 2.06895f
-C50 avss znm 33.0436f
-C51 avdd o 31.8666f
-C52 ypm avdd 31.2222f
-C53 a_43320_1080# bna 1.62398f
-C54 avdd ynp 5.22276f
-C55 avss bna_ 17.5835f
-C56 bpb bna 1.42587f
-C57 avdd bna 1.14142f
-C58 bpa xp0 1.48234f
-C59 avss bnb 69.2875f
-C60 en o 1.16256f
-C61 a_43320_1080# zpp 2.53545f
-C62 bpb a_36600_8160# 1.13629f
-C63 avdd a_36600_8160# 1.43138f
-C64 avss znp 76.7963f
-C65 inm xp0 1.56839f
-C66 avss ynm 30.6754f
-C67 bpb zpp 7.77125f
-C68 avdd zpp 80.8802f
-C69 inp xp1 1.56737f
-C70 en bna 1.5757f
-C71 inp o 5.84491f
-C72 zpm znm 15.9761f
-C73 ypm inp 3.30344f
-C74 bpb a_39960_8160# 1.13629f
-C75 avdd a_39960_8160# 1.43712f
-C76 en zpp 6.20059f
-C77 bpb a_39000_8160# 1.13629f
-C78 avdd a_39000_8160# 1.43138f
-C79 enb bna 2.29499f
-C80 bpa bpa_ 4.50883f
-C81 zpm bnb 5.24218f
-C82 znm o 39.9977f
-C83 avdd bpb 74.4033f
-C84 inp xn 3.66829f
-C85 xp0 ynp 2.75095f
-C86 ynm xp1 2.75095f
-C87 bna bna_ 2.95474f
-C88 o ynm 1.23196f
-C89 en bpb 1.96008f
-C90 avdd en 52.0781f
-C91 bnb bna 10.4204f
-C92 ynp znp 10.0172f
-C93 ynp ynm 1.52753f
-C94 znp bna 2.50436f
-C95 bnb zpp 4.8916f
-C96 avdd enb 5.15331f
-C97 avss inm 10.4124f
-C98 avdd inp 12.6091f
-C99 znp a_36600_8160# 1.6227f
-C100 znm bpb 8.04743f
-C101 en enb 5.85198f
-C102 avss zpm 8.59289f
-C103 avdd znm 15.0028f
-C104 znp a_39960_8160# 1.6227f
-C105 avss ypp 1.86535f
-C106 znp a_39000_8160# 1.6227f
-C107 avdd xp0 4.46656f
-C108 bnb a_43320_1080# 4.432f
-C109 avss o 18.4589f
-C110 avdd bnb 1.29848f
-C111 inm zpm 1.13442f
-C112 inm ypp 4.48782f
-C113 bpa xp1 1.48234f
-C114 ypm avss 1.91831f
-C115 bpb znp 5.59f
-C116 avdd znp 5.38398f
-C117 avdd ynm 5.37569f
-C118 avss ynp 19.816f
-C119 en bna_ 1.4299f
-C120 bpb a_35640_8160# 1.13629f
-C121 inm xp1 1.56839f
-C122 avdd a_35640_8160# 1.43674f
-C123 avss bna 70.973f
-C124 znm enb 2.13581f
-C125 inm o 6.9664f
-C126 inp znm 1.70255f
+C0 en bpb 1.96008f
+C1 bpb zpp 7.77125f
+C2 enb bpa_ 1.44426f
+C3 avss bpb 2.44549f
+C4 avdd a_15600_8110# 14.2517f
+C5 inm xp0 1.56839f
+C6 inm xn 3.66741f
+C7 ynm xp0 2.75095f
+C8 avss ynp 19.816f
+C9 znm enb 2.13581f
+C10 en zpp 6.20059f
+C11 bpb bpa_ 42.3645f
+C12 zpm ypm 9.05863f
+C13 inm avdd 14.8498f
+C14 en avss 9.24374f
+C15 avss zpp 4.63854f
+C16 avdd ynm 5.37569f
+C17 a_43320_1080# bnb 4.432f
+C18 bnb enb 1.95993f
+C19 znm bpb 8.04743f
+C20 en bpa_ 1.33939f
+C21 xn bna 1.76544f
+C22 inp avss 13.0274f
+C23 zpm avdd 28.9049f
+C24 ypp zpp 22.214f
+C25 avss ypp 1.86535f
+C26 znp enb 7.40656f
+C27 avdd bna 1.14142f
+C28 inm zpm 1.13442f
+C29 o avdd 31.8666f
+C30 znm avss 33.0436f
+C31 znp bpb 5.59f
+C32 a_36600_8160# bpb 1.13629f
+C33 inp znm 1.70255f
+C34 inm o 6.9664f
+C35 bnb zpp 4.8916f
+C36 a_35640_8160# bpb 1.13629f
+C37 o ynm 1.23196f
+C38 bnb avss 69.2875f
+C39 znp ynp 10.0172f
+C40 enb bpa 1.4995f
+C41 zpm o 42.5273f
+C42 avss znp 76.7963f
+C43 bna_ bna 2.95474f
+C44 bpb a_39960_8160# 1.13629f
+C45 bpa bpb 9.52617f
+C46 bpb a_39000_8160# 1.13629f
+C47 xp1 ynp 2.75095f
+C48 avdd enb 5.15331f
+C49 znm bnb 7.94137f
+C50 en bpa 2.21044f
+C51 bpa zpp 1.67045f
+C52 bpb a_15600_8110# 1.19718f
+C53 znm znp 5.94734f
+C54 xp0 ynp 2.75095f
+C55 ypm zpp 12.546f
+C56 avdd bpb 74.4033f
+C57 ypm avss 1.91831f
+C58 xp1 inp 1.56737f
+C59 avdd ynp 5.22276f
+C60 xn avss 5.53409f
+C61 a_43320_1080# bna 1.62398f
+C62 bnb znp 9.80187f
+C63 bpa bpa_ 4.50883f
+C64 inp ypm 3.30344f
+C65 en avdd 52.0781f
+C66 avdd zpp 80.8802f
+C67 enb bna 2.29499f
+C68 avdd avss 0.98193p
+C69 inm ynp 5.36401f
+C70 inp xp0 1.56737f
+C71 ypm ypp 1.15122f
+C72 inp xn 3.66829f
+C73 ynm ynp 1.52753f
+C74 znp a_36600_8160# 1.6227f
+C75 zpm bpb 7.74006f
+C76 a_35640_8160# znp 1.6227f
+C77 xn ypp 1.10649f
+C78 inp avdd 12.6091f
+C79 inm avss 10.4124f
+C80 avdd bpa_ 24.3007f
+C81 avss ynm 30.6754f
+C82 bpb bna 1.42587f
+C83 avdd ypp 25.3815f
+C84 en zpm 2.06895f
+C85 zpm zpp 4.85362f
+C86 inp ynm 6.43281f
+C87 znm avdd 15.0028f
+C88 zpm avss 8.59289f
+C89 inm ypp 4.48782f
+C90 en bna 1.5757f
+C91 en bna_ 1.4299f
+C92 znp a_39960_8160# 1.6227f
+C93 o ynp 1.37596f
+C94 avss bna 70.973f
+C95 avss bna_ 17.5835f
+C96 znp a_39000_8160# 1.6227f
+C97 en o 1.16256f
+C98 znm ynm 2.72714f
+C99 o avss 18.4589f
+C100 bnb avdd 1.29848f
+C101 inp o 5.84491f
+C102 zpm znm 15.9761f
+C103 avdd znp 5.38398f
+C104 avdd a_36600_8160# 1.43138f
+C105 xp1 bpa 1.48234f
+C106 avdd a_35640_8160# 1.43674f
+C107 znp ynm 8.52938f
+C108 znm o 39.9977f
+C109 zpm bnb 5.24218f
+C110 a_43320_1080# zpp 2.53545f
+C111 xp0 bpa 1.48234f
+C112 a_43320_1080# avss 4.93627f
+C113 bnb bna 10.4204f
+C114 bnb bna_ 15.3766f
+C115 xp1 avdd 4.46656f
+C116 en enb 5.85198f
+C117 xn ypm 1.10649f
+C118 avdd a_39960_8160# 1.43712f
+C119 avdd bpa 61.4305f
+C120 avss enb 42.6993f
+C121 avdd a_39000_8160# 1.43138f
+C122 ypm avdd 31.2222f
+C123 xp1 inm 1.56839f
+C124 znp bna 2.50436f
+C125 xp1 ynm 2.75095f
+C126 avdd xp0 4.46656f
 C127 o vsub 36.154f
 C128 avss vsub 75.4687f
 C129 avdd vsub 0.93256p
@@ -1223,9 +1223,9 @@ C143 ynp vsub 4.87139f
 C144 bpa_ vsub 2.11447f
 .ends
 
-.subckt lpopamp inm inp en ib out w_12580_19660# avdd avss SUB w_12580_1300#
-Xlpopamp_slice_0 inm inp out avdd avss en SUB zpm znm ib w_12580_1300# lpopamp_slice
-Xlpopamp_slice_1 inm inp out avdd avss en SUB zpm znm ib w_12580_19660# lpopamp_slice
+.subckt lpopamp inm inp en ib out w_12580_19660# avdd avss w_12580_1300# vsub
+Xlpopamp_slice_0 inm inp out avdd avss en vsub zpm znm ib w_12580_1300# lpopamp_slice
+Xlpopamp_slice_1 inm inp out avdd avss en vsub zpm znm ib w_12580_19660# lpopamp_slice
 X0 znm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
 X1 znm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
 X2 znm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
@@ -1241,28 +1241,28 @@ X11 zpm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
 X12 znm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
 X13 zpm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
 X14 zpm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
-C0 inp out 1.38923f
-C1 avss znm 1.06851f
-C2 avss zpm 1.02939f
-C3 w_12580_19660# avdd 1.29765f
-C4 znm out 75.30543f
-C5 avss inm 10.24906f
-C6 zpm out 81.28934f
-C7 avss out 26.99505f
-C8 ib avss 10.6242f
-C9 inm out 1.52941f
-C10 ib out 1.27506f
-C11 avss en 9.11499f
-C12 avdd avss 34.97025f
-C13 avdd out 7.83506f
+C0 zpm avss 1.08213f
+C1 avdd out 7.64057f
+C2 avss ib 10.6242f
+C3 out inp 1.38923f
+C4 znm out 71.35223f
+C5 zpm out 77.65484f
+C6 avdd w_12580_19660# 1.29765f
+C7 avss inm 10.24906f
+C8 out ib 1.27467f
+C9 avss out 26.7588f
+C10 out inm 1.52941f
+C11 w_12580_1300# avss 1.30775f
+C12 avss en 9.11499f
+C13 avdd avss 34.97025f
 C14 avss inp 10.16965f
-C15 w_12580_1300# avss 1.30775f
-C16 avss SUB -19.97143f
-C17 avdd SUB 9.00518f
-C18 ib SUB 3.53392f
-C19 out SUB 75.25347f
-C20 inp SUB 1.7609f
-C21 en SUB 1.05492f
+C15 znm avss 1.12125f
+C16 avss vsub -19.91224f
+C17 avdd vsub 9.03828f
+C18 ib vsub 3.53392f
+C19 out vsub 75.45372f
+C20 inp vsub 1.7609f
+C21 en vsub 1.05492f
 .ends
 
 .subckt slot_6 s6_an[0] s6_an[1] vdd_3v3 vss_5v0 vdd_5v0 vss_3v3 analog_bus3 analog_bus2
@@ -1273,7 +1273,7 @@ C21 en SUB 1.05492f
 + dig_in[16] dig_in[17] dig_in[18] dig_in[19] dig_in[20] dig_in[21] dig_in[22] dig_in[23]
 + reset enable clk
 Xlvlshifter_0 enable en enb dvdd avdd vss_3v3 lvlshifter
-Xlpopamp_0 inm inp en ib out w_30700_50380# avdd avss vss_3v3 w_30700_68740# lpopamp
+Xlpopamp_0 inm inp en ib out w_30700_50380# avdd avss w_30700_68740# vss_3v3 lpopamp
 X0 vss_5v0 avss tm9k r_width=30u r_length=0.6u
 X1 vdd_5v0 avdd tm9k r_width=30u r_length=0.6u
 X2 analog_bus0 inm rm3 r_width=1.8u r_length=0.6u
@@ -1281,16 +1281,16 @@ X3 analog_bus1 inp rm3 r_width=1.8u r_length=0.6u
 X4 out s6_an[1] rm3 r_width=30u r_length=0.6u
 X5 ibias0 ib rm3 r_width=1.8u r_length=0.6u
 X6 vdd_3v3 dvdd tm9k r_width=3u r_length=0.6u
-C0 avdd ib 3.06824f
-C1 avdd avss 4.76452f
-C2 inp avss 7.6526f
-C3 inm avss 7.6083f
-C4 en avss 1.47027f
-C5 inp avdd 3.00344f
-C6 inm avdd 3.00344f
+C0 inp avss 7.6526f
+C1 ib avss 3.80098f
+C2 out avss 1.39625f
+C3 en avss 1.47027f
+C4 inm avdd 3.00344f
+C5 avdd inp 3.00344f
+C6 ib avdd 3.06824f
 C7 en avdd 2.33532f
-C8 avss out 1.44027f
-C9 avss ib 3.80098f
+C8 avdd avss 4.76452f
+C9 inm avss 7.6083f
 C10 vdd_3v3 vss_3v3 6.60257f
 C11 vdd_5v0 vss_3v3 6.86254f
 C12 vss_5v0 vss_3v3 2.07581f
@@ -1299,9 +1299,9 @@ C14 s6_an[1] vss_3v3 4.04412f
 C15 m5_253936_75943# vss_3v3 2.82993f ; **FLOATING
 C16 m3_254536_75943# vss_3v3 2.51176f ; **FLOATING
 C17 avss vss_3v3 -49.00237f
-C18 avdd vss_3v3 62.15077f
+C18 avdd vss_3v3 62.14108f
 C19 ib vss_3v3 12.34726f
-C20 out vss_3v3 0.29327p
+C20 out vss_3v3 0.2933p
 C21 inp vss_3v3 7.38245f
 C22 inm vss_3v3 5.75767f
 C23 en vss_3v3 15.71432f

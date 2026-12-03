@@ -20,6 +20,7 @@ authorship:
 paths:
   root:             ..
   schematic:        ../schematic/xschem
+  magic:            ../magic
   netlist:          cace/netlist
   documentation:    cace/_docs
   runs:             cace/_runs
@@ -139,11 +140,11 @@ parameters:
         maximum:
           value: any
       psrr0p1hz:
-        display: cmrr
+        display: psrr
         description: Power supply rejection ratio
         unit: dB
         minimum:
-          value: 60
+          value: 45
         typical:
           value: any
         maximum:

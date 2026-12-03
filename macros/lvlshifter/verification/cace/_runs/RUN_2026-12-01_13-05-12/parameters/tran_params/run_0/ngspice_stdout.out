@@ -1,0 +1,35 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: /foss/designs/gf180mcu_rodovalho_ip__lpopamp/macros/lvlshifter/verification/cace/_runs/run_2026-12-01_13-05-12/parameters/tran_params/run_0/tb_lvlshifter_tran.sch
+
+Option cshunt: 17 capacitors added with 1e-15 F each
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.xb                              -0.497729
+a                                     -3.49773
+vddlo                                 -0.49773
+xdut.yb                               0.312672
+vddhi                                  1.50227
+xdut.y                                 1.50227
+b                                  5.37896e-09
+vss                                          0
+xdut.x                               -0.328448
+q                                      1.50226
+avss                                  -3.49773
+v_a#branch                                   0
+v_vddlo#branch                     1.77107e-10
+v_vddhi#branch                    -1.77107e-10
+v_vss#branch                       4.68676e-20
+
+
+No. of Data Rows : 139
+Note: Simulation executed from .control section 

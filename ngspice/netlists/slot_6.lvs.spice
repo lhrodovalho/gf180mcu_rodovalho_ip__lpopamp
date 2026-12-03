@@ -1070,9 +1070,9 @@ X1038 bna en a_3240_1080# avss nfet_06v0 ad=1.98p pd=7.2u as=1.98p ps=7.2u w=6.6
 X1039 a_35160_1080# znp a_34920_1080# avss nfet_06v0 ad=1.98p pd=7.2u as=1.98p ps=7.2u w=6.6u l=0.6u
 .ends
 
-.subckt lpopamp inm inp SUB en ib out w_12580_19660# avdd avss w_12580_1300#
-Xlpopamp_slice_0 inm inp out avdd avss en SUB zpm znm ib w_12580_1300# lpopamp_slice
-Xlpopamp_slice_1 inm inp out avdd avss en SUB zpm znm ib w_12580_19660# lpopamp_slice
+.subckt lpopamp inm inp vsub en ib out w_12580_19660# avdd avss w_12580_1300#
+Xlpopamp_slice_0 inm inp out avdd avss en vsub zpm znm ib w_12580_1300# lpopamp_slice
+Xlpopamp_slice_1 inm inp out avdd avss en vsub zpm znm ib w_12580_19660# lpopamp_slice
 X0 znm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
 X1 znm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u
 X2 znm out cap_mim_2f0_m4m5_noshield c_width=48u c_length=5.4u

@@ -1,6 +1,6 @@
 #! /bin/bash
 
-magic -dnull -noconsole -T gf180mcuC.tech << EOF
+magic -dnull -noconsole -T gf180mcuD.tech << EOF
 load slot_6
 select top cell
 extract path extfiles

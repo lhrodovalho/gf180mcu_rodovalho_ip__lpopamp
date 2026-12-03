@@ -1,6 +1,6 @@
 #! /bin/bash
 
-magic -dnull -noconsole -T gf180mcuC.tech << EOF
+magic -dnull -noconsole -T gf180mcuD.tech << EOF
 load lvlshifter
 select top cell
 extract path extfiles

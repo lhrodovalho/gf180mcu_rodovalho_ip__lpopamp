@@ -1,0 +1,60 @@
+** sch_path: /foss/designs/gf180mcu_rodovalho_ip__lpopamp/macros/lvlshifter/verification/cace/_runs/RUN_2026-12-01_13-05-12/parameters/tran_params/run_0/tb_lvlshifter_tran.sch
+**.subckt tb_lvlshifter_tran
+xdut a q b vddhi vddlo vss lvlshifter
+**** begin user architecture code
+
+
+.include /foss/designs/gf180mcu_rodovalho_ip__lpopamp/macros/lvlshifter/verification/cace/netlist/schematic/lvlshifter.spice
+
+* Simulation control
+.option gmin=1e-12
+.option cshunt=1e-15
+.option method=Gear
+.param xtstart = 0
+.param xtend   = {xper}
+.param xtstep  = {xper/100}
+.tran {xtstep} {xtend} {xtstart}
+
+.save v(a) v(q)
+.control
+  run
+  let dv = v(a)-(vq)
+
+  meas tran vos find dv at=1.5u
+
+  wrdata /foss/designs/gf180mcu_rodovalho_ip__lpopamp/macros/lvlshifter/verification/cace/_runs/RUN_2026-12-01_13-05-12/parameters/tran_params/run_0/tb_lvlshifter_tran_0.data v(a) v(q)
+
+.endc
+
+
+
+.include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib sm141064.ngspice typical
+
+* no monte carlo
+.param   sw_stat_global = 0   sw_stat_mismatch = 0
+
+.temp 27
+
+
+* Simulation parameters
+.param xavdd = 5.0
+.param xdvdd = 3.0
+.param xavss = 0
+
+.param xvhi  = {xdvdd}
+.param xvlo  = {0}
+.param xper  = {1u}
+.param xtdel = {0}
+.param xtr   = {xper/2}
+.param xpw   = {1f}
+
+
+v_vss   GND vss 0
+v_vddhi vddhi avss dc {xavdd}
+v_vddlo vddlo avss dc {xdvdd}
+v_a a avss pulse({xvlo} {xvhi} {xtdel} {xtr} {xtr} {xpw} {xper})
+
+**** end user architecture code
+**.ends
+.end

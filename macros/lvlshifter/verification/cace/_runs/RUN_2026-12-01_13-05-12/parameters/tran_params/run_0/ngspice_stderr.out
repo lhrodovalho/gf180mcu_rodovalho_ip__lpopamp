@@ -1,0 +1,5 @@
+Warning from checkvalid: vector vq is not available or has zero length.
+Error: RHS "v(a)-(vq)" invalid
+Error: no such vector as dv.
+ meas tran vos find dv at=1.5u failed!
+

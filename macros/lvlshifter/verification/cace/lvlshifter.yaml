@@ -1,0 +1,118 @@
+# SPDX-FileCopyrightText: 2026 Tim Edwards and Simon Dorrer
+# SPDX-License-Identifier: Apache-2.0 WITH SHL-2.1
+#
+#--------------------------------------------------------------
+# CACE circuit characterization file
+#--------------------------------------------------------------
+
+name:           lvlshifter
+description:    Level shifter macro for GF180mcu
+PDK:            gf180mcuD
+
+cace_format:    5.2
+
+authorship:
+  designer:         Luis Henrique Rodovalho
+  company:          NaN
+  creation_date:    December 1, 2026
+  license:          Apache-2.0 WITH SHL-2.1
+
+paths:
+  root:             ..
+  schematic:        ../schematic/xschem
+  magic:            ../magic
+  layout:           ../layout
+  netlist:          cace/netlist
+  documentation:    cace/_docs
+  runs:             cace/_runs
+
+pins:
+  vddhi:
+    description: Higher voltage supply
+    type: power
+    direction: inout
+    Vmin: 3.0
+    Vmax: 3.6
+  vddlo:
+    description: lower voltage supply
+    type: power
+    direction: inout
+    Vmin: 5.5
+    Vmax: 3.0
+  vss:
+    description: Analog ground
+    type: ground
+    direction: inout
+  a:
+    description: Level shifter input
+    type: signal
+    direction: input
+  q:
+    description: Level shifter non-inverting output
+    type: signal
+    direction: output
+  q:
+    description: Level shifter non-inverting output
+    type: signal
+    direction: output
+
+default_conditions:
+  vdd:
+    description: Analog power supply voltage
+    display: VDD
+    unit: V
+    typical: 5.0
+  corner_mos:
+    description: Process corner MOSFET
+    display: Corner MOSFET
+    typical: tt
+  temp:
+    description: Ambient temperature
+    display: Temperature
+    unit: °C
+    typical: 27
+
+parameters:
+  tran_params:
+    spec:
+      vos:
+        display: Offset voltage for output on
+        description: Offset voltage for output on
+        unit: V
+        minimum:
+          value: -1e-3
+        typical:
+          value: 0
+        maximum:
+          value: 1e-3
+
+    tool:
+      ngspice:
+        template: tb_lvlshifter_tran.sch
+        format: ascii
+        suffix: .data
+        variables: [vos]
+    plot:
+      output:
+        type: xyplot
+        xaxis: time
+        yaxis: [a,q]
+        limits: auto
+    variables:
+      time:
+        display: time
+        unit: ms
+      a:
+        display: "in" 
+        unit: V
+      q:
+        display: "out" 
+        unit: V
+    conditions:
+      vdd:
+        typical: 5.0
+      corner_mos:
+        typical: typical
+      temp:
+        typical: 27
+
