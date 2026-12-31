@@ -47,7 +47,7 @@ This project simulation and characterization (AC only) is partially run with [CA
 - [Documentation](macros/lpopamp/verification/cace/_docs/lpopamp.md)
 - [Characterization](macros/lpopamp/verification/cace/_docs/lpopamp_pex.md)
 
-Additional testbenches (DC and transient) and schematics can be found at [Xschem folder](macro/lpopamp/verification/cace/_docs/lpopamp.md).
+Additional testbenches (DC, transient, and noise) can be found at [Xschem folder](xschem/).
 
 ## References
 [1]: Rodovalho, Luis Henrique, Cesar Ramos Rodrigues, and Orazio Aiello. "Rail-to-rail input/output bulk driven class AB operational amplifier with improved composite transistors." Analog Integrated Circuits and Signal Processing (2023): 1-13. DOI: https://doi.org/10.1007/s10470-023-02160-0
