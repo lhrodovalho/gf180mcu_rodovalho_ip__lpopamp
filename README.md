@@ -51,4 +51,5 @@ Additional testbenches (DC, transient, and noise) can be found at [Xschem folder
 
 ## References
 [1]: Rodovalho, Luis Henrique, Cesar Ramos Rodrigues, and Orazio Aiello. "Rail-to-rail input/output bulk driven class AB operational amplifier with improved composite transistors." Analog Integrated Circuits and Signal Processing (2023): 1-13. DOI: https://doi.org/10.1007/s10470-023-02160-0
+
 [2]: Hogervorst, Ron, et al. "A compact power-efficient 3 V CMOS rail-to-rail input/output operational amplifier for VLSI cell libraries." IEEE journal of solid-state circuits 29.12 (1994): 1505-1513. DOI: https://doi.org/10.1109/ISSCC.1994.344656
